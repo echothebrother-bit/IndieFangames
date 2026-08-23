@@ -1,0 +1,3 @@
+## This is for me and murphy, in case either of us forget the template for .bat files.
+
+"D:/EpicGames/UE_4.27/Binaries/Win64/UE4Editor.exe" "D:EpicGames/IndieFangames/IndieFangames.uproject" [Mapname] -game

@@ -1,0 +1,7 @@
+"Level 2 sniper" - Lead Developer
+Murphy - Future Developer
+
+ALL OF THE MODELS OR TEXTURES USED IN THIS GAME ARE TOOKEN OR BASED OFF OTHER RESOURCES. THEY BELONG TO THE FOLLOWING:
+-TheMeatly Games - Creator of "Bendy And The Ink Machine"
+-Nikita Kolesnikov/Dynamic Pixels/TinyBuild - Creator of "Hello Neighbor"
+-Epic Games - Rights to Unreal Engine and the Unreal Engine logo

@@ -1,0 +1,1 @@
+"D:/EpicGames/UE_4.27/Engine/Binaries/Win64/UE4Editor.exe" "D:/EpicGames/IndieFanGames/IndieFangames.uproject" /Content/Maps/NewMap.uproject -Game
